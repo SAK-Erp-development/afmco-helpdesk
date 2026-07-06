@@ -1,0 +1,51 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-image: url('https://afmco.sa/files/digital-global-technology-banner-with-circuit-diagram_1017-17946.avif');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #111827;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+html[lang="ar"] body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+}
+.glass-card {
+    background-color: rgba(31, 41, 55, 0.75);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.nav-logo {
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+}
+html {
+    scroll-behavior: smooth;
+}
+.lang-toggle { display: flex; gap: 6px; align-items: center;}
+.lang-btn {
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: transparent;
+    color: #9CA3AF;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+.lang-btn.active {
+    background-color: #16A34A;
+    color: white;
+    border-color: #16A34A;
+}
+.lang-btn:hover { border-color: #16A34A;}
+html[lang="ar"] .flex-row-nav { flex-direction: row-reverse;}
+html[lang="ar"] .space-x-8 { margin-left: 0; margin-right: 0;}
+html[lang="ar"] .space-x-8 > :not([hidden]) ~ :not([hidden]) { margin-right: calc(8 * 0.25rem); margin-left: 0;}
+html[lang="ar"] .justify-between { flex-direction: row-reverse;}
